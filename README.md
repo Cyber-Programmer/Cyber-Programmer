@@ -9,4 +9,4 @@
 - 😄 Pronouns: he/he
 - ⚡ Fun fact: Eat -> Code -> Game -> Gym -> Sleep -> Repeat
 
-[![committers.top badge](https://user-badge.committers.top/pakistan/Cyber-Programmer.svg)](https://user-badge.committers.top/pakistan/Cyber-Programmer)
+## [![committers.top badge](https://user-badge.committers.top/pakistan/Cyber-Programmer.svg)](https://user-badge.committers.top/pakistan/Cyber-Programmer)
